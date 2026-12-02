@@ -5,6 +5,7 @@
   <a href="./Mohamed_Kandil_CV_Arabic.pdf"><img src="https://img.shields.io/badge/CV-Arabic_PDF-0b2233?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Arabic"></a>
   <a href="mailto:mawaad3000@gmail.com"><img src="https://img.shields.io/badge/Email-mawaad3000%40gmail.com-0b2233?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/mohamed-awad-kandiel"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Kandil-0b2233?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://mawadrezk.github.io/"><img src="https://img.shields.io/badge/Website-mawadrezk.github.io-0b2233?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
 </p>
 
 <p align="center">
@@ -61,4 +62,5 @@ React and the ArcGIS Maps SDK for GIS web maps. Python is next.
 ## Contact
 - Email: [mawaad3000@gmail.com](mailto:mawaad3000@gmail.com)
 - LinkedIn: [mohamed-awad-kandiel](https://www.linkedin.com/in/mohamed-awad-kandiel)
+- Website: [mawadrezk.github.io](https://mawadrezk.github.io/)
 - Location: Riyadh, Saudi Arabia
