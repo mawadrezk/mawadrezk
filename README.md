@@ -47,7 +47,13 @@ I work in ArcGIS Pro, AutoCAD, Civil 3D and Earthwork, and I am building web map
 ![React](https://img.shields.io/badge/React-0b2233?style=for-the-badge&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-0b2233?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![VS Code](https://img.shields.io/badge/VS_Code-0b2233?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## Projects
-- **[Riyadh Map Services](https://mawadrezk.github.io/riyadh-map-services/)**: interactive web map of services in Riyadh.
+| Project | What it does | Stack |
+|---|---|---|
+| **[Riyadh Services Map](https://github.com/mawadrezk/riyadh-map-services)** ([live](https://mawadrezk.github.io/riyadh-map-services/)) | Nearest services, shortest road route, buffers and coverage analysis for hospitals, schools, pharmacies and mosques in Riyadh. | Leaflet, Turf.js, OSRM |
+| **[Riyadh Services Map: Mapbox](https://github.com/mawadrezk/riyadh-mapbox-services)** ([live](https://mawadrezk.github.io/riyadh-mapbox-services/)) | 3,039 OpenStreetMap services with type filters and an Arabic RTL interface. | Mapbox GL JS, GeoJSON |
+| **[Earth Pro 3D](https://github.com/mawadrezk/Earth-pro-)** ([live](https://mawadrezk.github.io/Earth-pro-/)) | Survey-style web map: measure length and area, annotate, 3D buildings, export KMZ, PDF and TXT. | Mapbox GL JS, Mapbox GL Draw, Turf.js |
+| **[Riyadh District Price Map](https://github.com/mawadrezk/riyadh-map)** ([live](https://mawadrezk.github.io/riyadh-map/)) | Choropleth of Riyadh districts with price slider and search (demo price values). | Leaflet, GeoJSON |
+| **[CRUD](https://github.com/mawadrezk/CRUD)** | Product management practice app with local storage. | JavaScript, HTML, CSS |
 
 ## Learning now
 React and the ArcGIS Maps SDK for GIS web maps. Python is next.
