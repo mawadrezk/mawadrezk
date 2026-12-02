@@ -1,8 +1,8 @@
-<p align="center"><img src="./12-banner.png" alt="Mohamed Kandil - Survey Manager and GIS Specialist" width="100%"></p>
+<p align="center"><img src="./banner.svg" alt="Mohamed Kandil - Survey Manager and GIS Specialist" width="100%"></p>
 
 <p align="center">
-  <a href="./13-Mohamed_Kandil_CV_English.pdf"><img src="https://img.shields.io/badge/CV-English_PDF-0b2233?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English"></a>
-  <a href="./14-Mohamed_Kandil_CV_Arabic.pdf"><img src="https://img.shields.io/badge/CV-Arabic_PDF-0b2233?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Arabic"></a>
+  <a href="./Mohamed_Kandil_CV_English.pdf"><img src="https://img.shields.io/badge/CV-English_PDF-0b2233?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV English"></a>
+  <a href="./Mohamed_Kandil_CV_Arabic.pdf"><img src="https://img.shields.io/badge/CV-Arabic_PDF-0b2233?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Arabic"></a>
   <a href="mailto:mawaad3000@gmail.com"><img src="https://img.shields.io/badge/Email-mawaad3000%40gmail.com-0b2233?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/mohamed-awad-kandiel"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Kandil-0b2233?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
